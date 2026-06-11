@@ -1,0 +1,134 @@
+[
+    {
+        "question": "show active announcements",
+        "sql": "SELECT * FROM announcements WHERE is_active = 1 LIMIT 20"
+    },
+    {
+        "question": "show active announcements",
+        "sql": "SELECT * FROM announcements WHERE is_active = 1 LIMIT 20"
+    },
+    {
+        "question": "show active students",
+        "sql": "SELECT * FROM students WHERE is_active = 1 LIMIT 20"
+    },
+    {
+        "question": "electivesubjects",
+        "sql": "SELECT * FROM electivesubjects LIMIT 20"
+    },
+    {
+        "question": "show all student",
+        "sql": "SELECT * FROM students LIMIT 20"
+    },
+    {
+        "question": "show all student count",
+        "sql": "SELECT COUNT(*) as total FROM students LIMIT 20"
+    },
+    {
+        "question": "show all student count is active",
+        "sql": "SELECT COUNT(*) as total FROM students WHERE is_active = 1 LIMIT 20"
+    },
+    {
+        "question": "show all student count is delete",
+        "sql": "SELECT COUNT(*) as total FROM students LIMIT 20"
+    },
+    {
+        "question": "show student Diya middlename",
+        "sql": "SELECT middlename, id FROM students LIMIT 20"
+    },
+    {
+        "question": "show student Diya middlename first 5 ",
+        "sql": "SELECT middlename, id FROM students LIMIT 20"
+    },
+    {
+        "question": "show student  middlename first 5 ",
+        "sql": "SELECT middlename, id FROM students LIMIT 20"
+    },
+    {
+        "question": "show 5 student  middlename",
+        "sql": "SELECT middlename, id FROM students LIMIT 20"
+    },
+    {
+        "question": "show announcements",
+        "sql": "SELECT announcements.* FROM announcements LIMIT 20"
+    },
+    {
+        "question": "show show adminfaqs",
+        "sql": "SELECT adminfaqs.* FROM adminfaqs LIMIT 20"
+    },
+    {
+        "question": "show title announcements",
+        "sql": "SELECT title FROM announcements LIMIT 20"
+    },
+    {
+        "question": "show id title announcements",
+        "sql": "SELECT id, title FROM announcements LIMIT 20"
+    },
+    {
+        "question": "first 10 students",
+        "sql": "SELECT students.* FROM students LIMIT 20"
+    },
+    {
+        "question": "last 3 teachers",
+        "sql": "SELECT teachers.* FROM teachers LIMIT 20"
+    },
+    {
+        "question": "count announcements",
+        "sql": "SELECT COUNT(*) as total FROM announcements LIMIT 20"
+    },
+    {
+        "question": "last 5 active announcements",
+        "sql": "SELECT announcements.* FROM announcements WHERE is_active = 1 LIMIT 20"
+    },
+    {
+        "question": "last 5 active announcements",
+        "sql": "SELECT announcements.* FROM announcements WHERE is_active = 1 ORDER BY announcements.id DESC LIMIT 5"
+    },
+    {
+        "question": "give me teacher name",
+        "sql": "SELECT teachers.* FROM teachers LIMIT 20"
+    },
+    {
+        "question": "show announcements with users",
+        "sql": "SELECT announcements.* FROM announcements JOIN users ON announcements.user_id = users.id LIMIT 20"
+    },
+    {
+        "question": "show all bus",
+        "sql": "SELECT buses.* FROM buses LIMIT 20"
+    },
+    {
+        "question": "show bus route_id 2",
+        "sql": "SELECT routes.id FROM routes LIMIT 20"
+    },
+    {
+        "question": "show bus route id 2",
+        "sql": "SELECT routes.id FROM routes LIMIT 20"
+    },
+    {
+        "question": "show bus route 2",
+        "sql": "SELECT routes.* FROM routes LIMIT 20"
+    },
+    {
+        "question": "show class 7 attendances",
+        "sql": "SELECT tenants.* FROM tenants LIMIT 20"
+    },
+    {
+        "question": "show class id 11 student",
+        "sql": "SELECT students.class_id, students.id FROM students LIMIT 20"
+    },
+    {
+        "question": "id 8 student name",
+        "sql": "SELECT students.id FROM students LIMIT 20"
+    },
+    {
+        "question": "show all active student count",
+        "sql": "SELECT students.* FROM students WHERE is_active = 1 LIMIT 20"
+    },
+    {
+        "question": "give me count of students ",
+        "sql": "SELECT students.* FROM students LIMIT 20"
+    },
+    {
+        "question": "give me tearcher list",
+        "sql": "SELECT teachers.* FROM teachers LIMIT 20"
+    }
+]
